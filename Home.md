@@ -1,1 +1,1 @@
-Welcome to the AdversarySimulations wiki!
+Welcome to the Adversary Simulations wiki!
